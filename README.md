@@ -28,11 +28,11 @@ The tool reimplements Falcom’s internal checksum routine (reverse-engineered f
   - Inventory and equipment  
 
 ### Disclaimer
-This tool is a **fan-made, reverse-engineered utility**.  
-It is not affiliated with Nihon Falcom, XSEED, or any official publisher.  
-For research, preservation, and personal use only.  
-Always back up your save files before making modifications.  
-The README was written by GPT.
+- This tool is a **fan-made, reverse-engineered utility**.  
+- It is not affiliated with Nihon Falcom, XSEED, or any official publisher.  
+- For research, preservation, and personal use only.  
+- Always back up your save files before making modifications.  
+- The README was written by GPT.
 ---
 
 ## 中文介绍  
@@ -62,8 +62,8 @@ The README was written by GPT.
   - 修改物品与装备  
 
 ### 免责声明
-本工具为 **玩家自制的逆向工程项目**。  
-与 Nihon Falcom、XSEED 或任何官方发行方无关。  
-仅供研究、保存与个人使用。  
-在修改存档前，请务必做好备份。  
-本文档由GPT所写。  
+- 本工具为 **玩家自制的逆向工程项目**。  
+- 与 Nihon Falcom、XSEED 或任何官方发行方无关。  
+- 仅供研究、保存与个人使用。  
+- 在修改存档前，请务必做好备份。  
+- 本文档由GPT所写。  
