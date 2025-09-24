@@ -1,9 +1,9 @@
-# Trails in the Sky FC Save Validator & Fixer  
+# The Legend of Heroes: Trails in the Sky 1st Chapter Save Validator & Fixer  
 # 空之轨迹FC 存档校验与修复工具  
 
 ## English Introduction  
 
-This project provides a **save file validation and repair tool** for *The Legend of Heroes: Trails in the Sky FC* (*First Chapter*).  
+This project provides a **save file validation and repair tool** for *The Legend of Heroes: Trails in the Sky 1st Chapter*.  
 The tool reimplements Falcom’s internal checksum routine (reverse-engineered from the executable) to verify and correct save data integrity.  
 
 ### How It Works
@@ -37,7 +37,7 @@ The README was written by GPT.
 
 ## 中文介绍  
 
-本项目是一个用于 **《英雄传说：空之轨迹FC》存档验证与修复** 的工具。  
+本项目是一个用于 **《英雄传说：空之轨迹1ST》存档验证与修复** 的工具。  
 它完整复现了 Falcom 在游戏执行文件中实现的 **自定义校验算法**，可以检测并修正存档中的 CRC 校验值。  
 
 ### 工作原理
